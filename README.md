@@ -1,4 +1,4 @@
-# Olá! Eu sou [Elim Estersam De Luccas Chirnev] 👋
+# Olá! Eu sou Elim Estersam De Luccas Chirnev 👋
 
 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** em fase de conclusão, focado em construir soluções práticas que unem boa arquitetura de código, usabilidade e qualidade de software.
 

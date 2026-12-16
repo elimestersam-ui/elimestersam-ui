@@ -2,7 +2,7 @@
 
 Estudante de Análise e Desenvolvimento de Sistemas (ADS) em fase de conclusão, focado em construir soluções práticas que unem boa arquitetura de código, usabilidade e qualidade de software.
 
-- 🔭 **Atualmente trabalhando em:** Desenvolvimento do sistema de gestão de ordens de serviço [PrimeMotoCenter-Gestao](https://github.com).
+- 🔭 **Atualmente trabalhando em:** Desenvolvimento do sistema de gestão de ordens de serviço [PrimeMotoCenter-Gestao](https://github.com/elimestersam-ui/PrimeMotoCenter-Gestao).
 - 🌱 **Estudando e aplicando:** Desenvolvimento Web Full Stack, Modelagem de Dados, Computação em Nuvem e Automação de Testes.
 - 🎯 **Objetivo:** Buscando oportunidade de Estágio ou Desenvolvedor Júnior para contribuir com projetos reais e evoluir tecnicamente.
 
@@ -24,9 +24,9 @@ Base técnica consolidada através da formação acadêmica e projetos práticos
 
 | Projeto | Descrição | Tecnologias |
 | :--- | :--- | :--- |
-| **[PrimeMotoCenter-Gestao](https://github.com)** | Sistema de gerenciamento de ordens de serviço e manutenção, aplicando conceitos de CRUD, regras de negócio e modelagem de dados. | `JavaScript` `HTML/CSS` `Banco de Dados` |
-| **[meu-portfolio-ads](https://github.com)** | Repositório central com implementações práticas das disciplinas do curso de ADS, incluindo lógica, POO e scripts de banco de dados. | `JavaScript` `SQL` `Testes` |
-| **[rico-acabamentos](https://github.com)** | Desenvolvimento de interface e estruturação web para apresentação comercial. | `HTML` `CSS` |
+| **[PrimeMotoCenter-Gestao](https://github.com/elimestersam-ui/PrimeMotoCenter-Gestao)** | Sistema de gerenciamento de ordens de serviço e manutenção, aplicando conceitos de CRUD, regras de negócio e modelagem de dados. | `JavaScript` `HTML/CSS` `Banco de Dados` |
+| **[meu-portfolio-ads](https://github.com/elimestersam-ui/meu-portfolio-ads)** | Repositório central com implementações práticas das disciplinas do curso de ADS, incluindo lógica, POO e scripts de banco de dados. | `JavaScript` `SQL` `Testes` |
+| **[rico-acabamentos](https://github.com/elimestersam-ui/rico-acabamentos)** | Desenvolvimento de interface e estruturação web para apresentação comercial. | `HTML` `CSS` |
 
 ---
 
@@ -48,5 +48,6 @@ Base técnica consolidada através da formação acadêmica e projetos práticos
 
 ### 📫 Como me encontrar
 
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com/in/elim-estersam-3420a0295)
+
 - **E-mail:** elimestersam@gmail.com
